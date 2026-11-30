@@ -1,0 +1,12 @@
+[
+  { "id": "p-1", "posicion": 1, "nombre": "LUCÍA R.", "correo": "lucia.r@dam.es", "tipo": "ESTUDIANTE", "puntos": 45, "esUsuario": false, "colorHex": 4294828103 },
+  { "id": "p-2", "posicion": 2, "nombre": "PabloDev", "correo": "pablo@dam.es", "tipo": "PROFESORADO", "puntos": 41, "esUsuario": false, "colorHex": 4287898621 },
+  { "id": "p-3", "posicion": 3, "nombre": "Nerea_K", "correo": "nerea.k@dam.es", "tipo": "ESTUDIANTE", "puntos": 40, "esUsuario": false, "colorHex": 4294818420 },
+  { "id": "p-4", "posicion": 4, "nombre": "Tú · mcoma", "correo": "mcoma@dam.es", "tipo": "ESTUDIANTE", "puntos": 38, "esUsuario": true, "colorHex": 4287037356 },
+  { "id": "p-5", "posicion": 5, "nombre": "Hugo M.", "correo": "hugo.m@dam.es", "tipo": "ESTUDIANTE", "puntos": 35, "esUsuario": false, "colorHex": 4294763341 },
+  { "id": "p-6", "posicion": 6, "nombre": "Aitana", "correo": "aitana@dam.es", "tipo": "INVITADO", "puntos": 33, "esUsuario": false, "colorHex": 4292392190 },
+  { "id": "p-7", "posicion": 7, "nombre": "xavier.dev", "correo": "xavier@dam.es", "tipo": "PROFESORADO", "puntos": 30, "esUsuario": false, "colorHex": 4284995833 },
+  { "id": "p-8", "posicion": 8, "nombre": "Iván G.", "correo": "ivan.g@dam.es", "tipo": "ESTUDIANTE", "puntos": 27, "esUsuario": false, "colorHex": 4287037356 },
+  { "id": "p-9", "posicion": 9, "nombre": "Sara P.", "correo": "sara.p@dam.es", "tipo": "INVITADO", "puntos": 26, "esUsuario": false, "colorHex": 4291081725 },
+  { "id": "p-10", "posicion": 10, "nombre": "Dani_804", "correo": "dani804@dam.es", "tipo": "ESTUDIANTE", "puntos": 19, "esUsuario": false, "colorHex": 4294818420 }
+]

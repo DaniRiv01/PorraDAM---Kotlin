@@ -1,0 +1,47 @@
+[
+  {
+    "id": 102,
+    "equipoLocal": "Atlético de Madrid",
+    "equipoVisitante": "Real Madrid",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "pronosticoLocal": 2,
+    "pronosticoVisitante": 1
+  },
+  {
+    "id": 103,
+    "equipoLocal": "FC Barcelona",
+    "equipoVisitante": "Villarreal CF",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "pronosticoLocal": 2,
+    "pronosticoVisitante": 0
+  },
+  {
+    "id": 104,
+    "equipoLocal": "Sevilla FC",
+    "equipoVisitante": "Real Sociedad",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "pronosticoLocal": 1,
+    "pronosticoVisitante": 0
+  },
+  {
+    "id": 101,
+    "equipoLocal": "Betis",
+    "equipoVisitante": "Valencia CF",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "pronosticoLocal": 1,
+    "pronosticoVisitante": 1
+  },
+  {
+    "id": 105,
+    "equipoLocal": "Athletic Club",
+    "equipoVisitante": "Celta de Vigo",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "pronosticoLocal": 1,
+    "pronosticoVisitante": 0
+  }
+]

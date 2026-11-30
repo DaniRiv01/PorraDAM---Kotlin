@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "equipoLocal": "Atlético de Madrid",
+    "equipoVisitante": "Real Madrid"
+  },
+  {
+    "id": 2,
+    "equipoLocal": "FC Barcelona",
+    "equipoVisitante": "Villarreal CF"
+  },
+  {
+    "id": 3,
+    "equipoLocal": "Sevilla FC",
+    "equipoVisitante": "Real Sociedad"
+  },
+  {
+    "id": 4,
+    "equipoLocal": "Betis",
+    "equipoVisitante": "Valencia CF"
+  },
+  {
+    "id": 5,
+    "equipoLocal": "Athletic Club",
+    "equipoVisitante": "Celta de Vigo"
+  }
+]
