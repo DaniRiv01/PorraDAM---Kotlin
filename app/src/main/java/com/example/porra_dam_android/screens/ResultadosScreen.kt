@@ -47,7 +47,6 @@ fun ResultadosScreen(
 
     Box(modifier = modifier.fillMaxSize()) {
         Column(modifier = Modifier.fillMaxSize()) {
-            // Cabecera
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -83,7 +82,6 @@ fun ResultadosScreen(
 
                 Spacer(modifier = Modifier.height(12.dp))
 
-                // Buscador por equipo
                 OutlinedTextField(
                     value = vm.busqueda,
                     onValueChange = vm::cambiarBusqueda,
@@ -103,7 +101,6 @@ fun ResultadosScreen(
 
                 Spacer(modifier = Modifier.height(8.dp))
 
-                // Chips de filtro por puntos obtenidos
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -120,7 +117,6 @@ fun ResultadosScreen(
                 }
             }
 
-            // LazyColumn con key estable
             LazyColumn(
                 modifier = Modifier
                     .weight(1f)
@@ -212,7 +208,6 @@ fun ItemResultado(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                // Escudos y nombres
                 Column(modifier = Modifier.weight(1f)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Image(
@@ -235,7 +230,6 @@ fun ItemResultado(
                     }
                 }
 
-                // Marcador oficial
                 Column(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     modifier = Modifier.padding(horizontal = 20.dp)
@@ -245,7 +239,6 @@ fun ItemResultado(
                     Text(text = partido.golesVisitante?.toString() ?: "-", fontWeight = FontWeight.Bold, fontSize = 16.sp)
                 }
 
-                // Puntos obtenidos
                 Surface(
                     shape = RoundedCornerShape(8.dp),
                     color = pointsBgColor
@@ -261,7 +254,6 @@ fun ItemResultado(
 
             Spacer(modifier = Modifier.height(12.dp))
 
-            // Tu pronóstico + Botones Editar y Borrar
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,

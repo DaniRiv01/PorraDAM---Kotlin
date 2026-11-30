@@ -7,10 +7,6 @@ import org.json.JSONArray
 import java.io.IOException
 import kotlin.math.abs
 
-/**
- * Object singleton que centraliza la carga de datos externos desde assets JSON
- * y proporciona datos iniciales y reglas de puntuación.
- */
 object DatosPrueba {
     var partidos: List<Partido> = emptyList()
         private set
@@ -51,10 +47,6 @@ object DatosPrueba {
         cargado = true
     }
 
-    /**
-     * Lectura de partidos desde assets usando JSONArray/JSONObject nativo de Android
-     * (con fallback a Gson).
-     */
     fun leerPartidosJson(context: Context, filename: String): List<Partido> {
         return try {
             val texto = context.assets.open(filename)
@@ -79,9 +71,6 @@ object DatosPrueba {
         }
     }
 
-    /**
-     * Lectura de participantes desde assets usando JSONArray/JSONObject nativo de Android.
-     */
     fun leerClasificacionJson(context: Context, filename: String): List<Participante> {
         return try {
             val texto = context.assets.open(filename)
@@ -119,9 +108,6 @@ object DatosPrueba {
         }
     }
 
-    /**
-     * Calcula los puntos de un partido individual.
-     */
     fun calcularPuntosPartido(partido: Partido): Int {
         val gl = partido.golesLocal ?: return 0
         val gv = partido.golesVisitante ?: return 0

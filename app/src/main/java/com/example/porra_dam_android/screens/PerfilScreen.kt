@@ -50,7 +50,6 @@ fun PerfilScreen(
             .background(Color(0xFFF1F5F9))
             .padding(horizontal = 16.dp)
     ) {
-        // LazyColumn principal que contiene el resumen de perfil, formulario y lista filtrada
         LazyColumn(
             modifier = Modifier
                 .weight(1f)

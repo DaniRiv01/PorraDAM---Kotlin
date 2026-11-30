@@ -42,7 +42,6 @@ fun ClasificacionScreen(
             .fillMaxSize()
             .background(Color.White)
     ) {
-        // Cabecera y filtros
         Column(
             modifier = Modifier
                 .fillMaxWidth()
@@ -91,7 +90,6 @@ fun ClasificacionScreen(
                 modifier = Modifier.fillMaxWidth()
             )
 
-            // Filtro por categoría (TipoParticipante)
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -113,7 +111,6 @@ fun ClasificacionScreen(
             }
         }
 
-        // Cabecera de la tabla
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -128,7 +125,6 @@ fun ClasificacionScreen(
 
         HorizontalDivider(color = Color(0xFFF1F5F9), thickness = 1.dp)
 
-        // Lista LazyColumn con key única
         LazyColumn(
             modifier = Modifier
                 .weight(1f)
@@ -162,7 +158,6 @@ fun ItemClasificacion(
             .padding(horizontal = 20.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        // Posición
         Text(
             text = participante.posicion.toString(),
             fontWeight = FontWeight.Bold,
@@ -170,7 +165,6 @@ fun ItemClasificacion(
             modifier = Modifier.width(28.dp)
         )
 
-        // Avatar
         Box(
             modifier = Modifier
                 .size(32.dp)
@@ -188,7 +182,6 @@ fun ItemClasificacion(
 
         Spacer(modifier = Modifier.width(12.dp))
 
-        // Nombre, categoría y corona
         Column(modifier = Modifier.weight(1f)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
@@ -213,7 +206,6 @@ fun ItemClasificacion(
             )
         }
 
-        // Puntos
         Text(
             text = "${participante.puntos} pts",
             fontWeight = FontWeight.Bold,
@@ -222,7 +214,6 @@ fun ItemClasificacion(
 
         Spacer(modifier = Modifier.width(8.dp))
 
-        // Acciones Editar y Borrar
         IconButton(onClick = onEditar, modifier = Modifier.size(30.dp)) {
             Icon(
                 Icons.Default.Edit,

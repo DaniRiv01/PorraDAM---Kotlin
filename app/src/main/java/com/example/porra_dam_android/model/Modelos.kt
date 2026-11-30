@@ -1,26 +1,17 @@
 package com.example.porra_dam_android.model
 
-/**
- * Categoría o rol de un participante/socio en la porra.
- */
 enum class TipoParticipante(val etiqueta: String) {
     ESTUDIANTE("Estudiante"),
     PROFESORADO("Profesorado"),
     INVITADO("Invitado")
 }
 
-/**
- * Filtros disponibles para la pantalla de Jornada.
- */
 enum class FiltroJornada(val etiqueta: String) {
     TODOS("Todos"),
     CON_PRONOSTICO("Pronosticados"),
     PENDIENTES("Pendientes")
 }
 
-/**
- * Filtros disponibles para la pantalla de Resultados.
- */
 enum class FiltroResultado(val etiqueta: String) {
     TODOS("Todos"),
     PLENO("Pleno (+8)"),
@@ -28,9 +19,6 @@ enum class FiltroResultado(val etiqueta: String) {
     FALLADOS("Sin puntos (0)")
 }
 
-/**
- * Modelo inmutable de un partido (uso de val y copy para recomposición en Compose).
- */
 data class Partido(
     val id: Int,
     val equipoLocal: String,
@@ -45,9 +33,6 @@ data class Partido(
         get() = pronosticoLocal != null && pronosticoVisitante != null
 }
 
-/**
- * Modelo inmutable de un participante / socio de la porra.
- */
 data class Participante(
     val id: String = "",
     val posicion: Int = 0,
@@ -59,9 +44,6 @@ data class Participante(
     val colorHex: Long = 0xFF16A34A
 )
 
-/**
- * Modelo para el formulario de Perfil y gestión de participantes/socios.
- */
 data class FormularioParticipante(
     val idEdicion: String? = null,
     val nombre: String = "",

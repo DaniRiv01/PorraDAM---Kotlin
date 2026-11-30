@@ -62,7 +62,6 @@ fun JornadaScreen(
 
     Box(modifier = modifier.fillMaxSize()) {
         Column(modifier = Modifier.fillMaxSize()) {
-            // Cabecera
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -126,7 +125,6 @@ fun JornadaScreen(
                 }
             }
 
-            // Buscador y Filtros
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -167,7 +165,6 @@ fun JornadaScreen(
                 }
             }
 
-            // Lista LazyColumn con key estable
             LazyColumn(
                 modifier = Modifier
                     .weight(1f)
@@ -252,7 +249,6 @@ fun ItemPartido(
         elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
-            // Barra superior de estado y acciones (Editar / Limpiar / Borrar)
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -298,7 +294,6 @@ fun ItemPartido(
 
             Spacer(modifier = Modifier.height(8.dp))
 
-            // Equipo Local
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -348,7 +343,6 @@ fun ItemPartido(
 
             Spacer(modifier = Modifier.height(12.dp))
 
-            // Equipo Visitante
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
